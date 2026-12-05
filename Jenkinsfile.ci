@@ -3,14 +3,14 @@
 properties([
     disableConcurrentBuilds(),
     parameters([
-        string(name: 'APP_REPO', defaultValue: 'Darshanbc/canteen-api-demo',
+        string(name: 'APP_REPO', defaultValue: 'Shiv-1802/canteen-api-demo',
                description: 'GitHub owner/repository for the application or its workshop fork'),
         string(name: 'APP_BRANCH', defaultValue: 'main',
-               description: 'Application branch to build, such as feature/team-01-starter-menu')
+               description: 'Application branch to build, such as feature/team-01-version1')
     ])
 ])
 
-def appRepo = params.APP_REPO?.trim() ?: 'Darshanbc/canteen-api-demo'
+def appRepo = params.APP_REPO?.trim() ?: 'Shiv-1802/canteen-api-demo'
 def appBranch = params.APP_BRANCH?.trim() ?: 'main'
 if (!(appRepo ==~ /[A-Za-z0-9-]+\/[A-Za-z0-9._-]+/)) {
     error 'APP_REPO must be a GitHub owner/repository pair.'
