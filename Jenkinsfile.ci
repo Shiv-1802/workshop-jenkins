@@ -5,7 +5,7 @@ properties([
     parameters([
         string(name: 'Shiv-1802/canteen-api-demo', defaultValue: 'Shiv-1802/canteen-api-demo',
                description: 'GitHub owner/repository for the application or its workshop fork'),
-        string(name: 'feature/team-01-version1', defaultValue: 'main',
+        string(name: 'APP_BRANCH', defaultValue: 'feature/team-01-version1',
                description: 'Application branch to build, such as feature/team-01-version1')
     ])
 ])
